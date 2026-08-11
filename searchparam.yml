@@ -1,6 +1,3 @@
-spring.profiles.active=dev
-
-# Force UTF-8 encoding
-spring.servlet.encoding.charset=UTF-8
-spring.servlet.encoding.enabled=true
-spring.servlet.encoding.force=true
+# Shared defaults for searchparam (all profiles)
+spring.application.name=searchparam
+app.labels.file=messages/labels.properties
